@@ -1,0 +1,25 @@
+{
+  "valid_user": {
+    "first_name": "Portfolio",
+    "last_name": "Tester",
+    "email": "replace-at-runtime@example.com",
+    "password": "StrongPass123!"
+  },
+  "existing_user": {
+    "first_name": "Existing",
+    "last_name": "User",
+    "email": "admin@yourstore.com",
+    "password": "StrongPass123!"
+  },
+  "invalid_login": {
+    "email": "not-a-user@example.com",
+    "password": "WrongPass123!"
+  },
+  "billing_address": {
+    "country": "United States",
+    "city": "New York",
+    "address1": "123 Test Automation Avenue",
+    "zip": "10001",
+    "phone": "2125550100"
+  }
+}

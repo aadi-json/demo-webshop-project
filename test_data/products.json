@@ -1,0 +1,52 @@
+{
+  "existing_product": {
+    "name": "14.1-inch Laptop",
+    "price": "1590.00"
+  },
+  "searchable_products": [
+    "14.1-inch Laptop",
+    "Build your own cheap computer",
+    "Build your own computer",
+    "Build your own expensive computer",
+    "Simple Computer",
+    "Computing and Internet",
+    "Fiction",
+    "Health Book",
+    "Science",
+    "Blue Jeans"
+  ],
+  "product_detail_catalog": [
+    "14.1-inch Laptop",
+    "Build your own cheap computer",
+    "Build your own computer",
+    "Build your own expensive computer",
+    "Simple Computer",
+    "Computing and Internet",
+    "Fiction",
+    "Health Book",
+    "Science",
+    "Blue Jeans",
+    "Casual Golf Belt",
+    "Black & White Diamond Heart",
+    "Create Your Own Jewelry",
+    "$25 Virtual Gift Card"
+  ],
+  "non_existing_searches": [
+    "Product That Does Not Exist 987654",
+    "Unavailable Laptop Model ZX-999",
+    "Retired Automation Book 404",
+    "No Such Blue Shoes 123",
+    "Imaginary Smartphone Pro Max",
+    "Discontinued Camera Lens 777",
+    "Missing Gift Card 000",
+    "Unknown Jewelry Item ABC",
+    "Nonexistent Desktop Computer",
+    "Out Of Catalog Test Product"
+  ],
+  "wishlist_product": {
+    "name": "Computing and Internet"
+  },
+  "non_existing_product": {
+    "name": "Product That Does Not Exist 987654"
+  }
+}

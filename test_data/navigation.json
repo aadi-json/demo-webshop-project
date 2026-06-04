@@ -1,0 +1,29 @@
+{
+  "header_links": [
+    ["Register", "/register"],
+    ["Log in", "/login"],
+    ["Shopping cart", "/cart"],
+    ["Wishlist", "/wishlist"]
+  ],
+  "category_links": [
+    ["Books", "/books"],
+    ["Computers", "/computers"],
+    ["Electronics", "/electronics"],
+    ["Apparel & Shoes", "/apparel-shoes"],
+    ["Digital downloads", "/digital-downloads"],
+    ["Jewelry", "/jewelry"],
+    ["Gift Cards", "/gift-cards"]
+  ],
+  "footer_links": [
+    ["Sitemap", "/sitemap"],
+    ["Shipping & Returns", "/shipping-returns"],
+    ["Privacy Notice", "/privacy-policy"],
+    ["Conditions of Use", "/conditions-of-use"],
+    ["About us", "/about-us"],
+    ["Contact us", "/contactus"],
+    ["Search", "/search"],
+    ["News", "/news"],
+    ["Blog", "/blog"],
+    ["New products", "/newproducts"]
+  ]
+}
